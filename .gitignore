@@ -102,3 +102,9 @@ dist
 
 # TernJS port file
 .tern-port
+
+# Prevent committing secrets and local databases
+*.key
+master.key
+*.pem
+*.db
